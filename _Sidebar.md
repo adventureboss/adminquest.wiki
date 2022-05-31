@@ -1,1 +1,2 @@
-- AssetPacks
+- [Assets](https://github.com/adventureboss/adminquest/wiki/Assets)
+- [Crypt Map](https://github.com/adventureboss/adminquest/wiki/Crypt-Map)
